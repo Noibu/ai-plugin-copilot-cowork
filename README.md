@@ -31,7 +31,7 @@ skills/<skill>/       SKILL.md, references/, and scripts/card.py for the skills 
 Zip the package files from the repository root:
 
 ```shell
-zip -r noibu-cowork.zip manifest.json color.png outline.png noibu-mcp-tools.json skills -x '*.DS_Store' -x '*__pycache__*'
+zip -r noibu-cowork.zip manifest.json declarativeAgent.json ai-plugin.json color.png outline.png noibu-mcp-tools.json skills -x '*.DS_Store' -x '*__pycache__*'
 ```
 
 Upload that zip to Cowork. Raise `version` in `manifest.json` before uploading a changed package.

@@ -23,7 +23,7 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
           CHANGED=$(git diff --name-only "$BASE_SHA" HEAD -- \
-            manifest.json color.png outline.png noibu-mcp-tools.json skills)
+            manifest.json declarativeAgent.json ai-plugin.json color.png outline.png noibu-mcp-tools.json skills)
           if [ -z "$CHANGED" ]; then
             echo "The package is unchanged, so no new version is needed."
             exit 0
