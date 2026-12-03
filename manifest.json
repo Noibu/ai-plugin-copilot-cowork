@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.28/MicrosoftTeams.schema.json",
   "manifestVersion": "1.28",
-  "version": "1.1.2",
+  "version": "1.2.0",
   "id": "2b1b1694-3a0f-4d10-b590-fd33a92eb90f",
   "developer": {
     "name": "Noibu Technologies",
@@ -22,6 +22,11 @@
     "outline": "outline.png"
   },
   "accentColor": "#20142D",
+  "copilotAgents": {
+    "declarativeAgents": [
+      { "id": "declarativeAgent", "file": "declarativeAgent.json" }
+    ]
+  },
   "agentSkills": [
     {
       "folder": "./skills/noibu-setup"
