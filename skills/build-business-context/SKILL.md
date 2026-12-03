@@ -17,7 +17,7 @@ Don't use it to analyse the store. That is `store-pulse`, `checkout-analysis`, `
 
 ## Guardrails
 
-- If Noibu tools aren't available, ask the user in one line to finish the Connect prompt, then stop.
+- If Noibu tools aren't available, ask the user in one line to finish the Connect prompt, then stop. The Connect prompt exists only in Cowork. With no RunScript tool this is Copilot Chat, not Cowork: ask the user instead, in one line, to type @Noibu and send the request again to the Noibu agent.
 - Reading data never permits a write. Never say the context is saved to Noibu without the tool's result.
 - If a file this skill needs is missing, say which in one line and stop.
 - **Grounded, never guessed.** Every claim in the file comes from research you can point to or from the user directly. Never print a researched fact (platform, payment processor, ownership) as confirmed; mark it `[CONFIRM]`.

@@ -20,7 +20,7 @@ Don't use it for:
 
 ## Guardrails
 
-- If Noibu tools aren't available, ask the user in one line to finish the Connect prompt, then stop. No partial numbers.
+- If Noibu tools aren't available, ask the user in one line to finish the Connect prompt, then stop. No partial numbers. The Connect prompt exists only in Cowork. With no RunScript tool this is Copilot Chat, not Cowork: ask the user instead, in one line, to type @Noibu and send the request again to the Noibu agent.
 - Reading data never permits a write. Never report a write as done without the tool's result.
 - If a file this skill needs is missing, say which in one line and stop.
 - **Bot filter first.** No segment becomes a priority before it has passed the bot filter in `references/queries.md`.

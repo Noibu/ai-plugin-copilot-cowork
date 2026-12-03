@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths:
       - manifest.json
+      - declarativeAgent.json
+      - ai-plugin.json
       - color.png
       - outline.png
       - noibu-mcp-tools.json
@@ -46,7 +48,7 @@ jobs:
       - name: Package plugin
         run: |
           mkdir -p dist
-          zip -r dist/noibu-cowork.zip manifest.json color.png outline.png noibu-mcp-tools.json skills \
+          zip -r dist/noibu-cowork.zip manifest.json declarativeAgent.json ai-plugin.json color.png outline.png noibu-mcp-tools.json skills \
             -x '*.DS_Store' -x '*__pycache__*'
 
       - name: Create release

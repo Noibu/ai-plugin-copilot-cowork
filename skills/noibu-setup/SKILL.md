@@ -22,7 +22,7 @@ Don't use it for:
 
 ## Guardrails
 
-- If Noibu tools aren't available, ask the user in one line to finish the Connect prompt, then stop.
+- If Noibu tools aren't available, ask the user in one line to finish the Connect prompt, then stop. The Connect prompt exists only in Cowork. With no RunScript tool this is Copilot Chat, not Cowork: ask the user instead, in one line, to type @Noibu and send the request again to the Noibu agent.
 - **Interactive only.** On a scheduled or unattended run, say "Noibu setup needs you in the chat, so this run did nothing." and stop.
 - **Four writes, each only after the user picks it in a question:** one scheduled prompt (step 8), one pull request on GitHub (step 5), merging that pull request (step 5), and saving a business context file the user supplied (step 6). Never report a write as done without the tool's result.
 - **Merge only the pull request this setup opened, and only when the user picks "Merge it for me".** Never merge any other pull request, approve one, change a branch rule, register or run a pipeline, or commit to a default branch. Those are the user's or their developer's.
@@ -58,6 +58,10 @@ Run once: `ls references/store.md references/code.md references/finish.md`
 On first use Cowork shows a **Connect** prompt that opens a Noibu sign-in window, and this turn can start before the sign-in finishes. If no `noibu_*` tool is available, reply with this line and stop:
 
 "Noibu isn't connected yet. Finish connecting with the Connect prompt, then say *continue* and I'll start your setup."
+
+The Connect prompt exists only in Cowork. With no RunScript tool this is Copilot Chat, not Cowork: reply with this line instead and stop:
+
+"Noibu isn't connected in this chat. Type @Noibu, send your request again and sign in when asked."
 
 If the user says they connected and a later message still has no `noibu_*` tool, suggest two things in order: start a new chat and say "continue my Noibu setup", because tools load at the start of a turn; then check that **Customize → Plugins → Noibu** shows **Connected**. Then stop.
 
