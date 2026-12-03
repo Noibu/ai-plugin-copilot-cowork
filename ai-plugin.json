@@ -3,6 +3,7 @@
     "schema_version": "v2.4",
     "name_for_human": "Noibu",
     "description_for_human": "Ecommerce analytics, error diagnosis and A/B tests from Noibu",
+    "description_for_model": "Noibu's tools for an online store that Noibu monitors: sessions, page visits, conversion, revenue, checkout, errors, page speed, A/B tests and releases. Use these functions for every question about how a store is doing, where shoppers drop off, what is broken or slow, and which products, channels, devices or countries convert. Start with noibu_list_domains, or noibu_get_domain when the user named a store, to resolve the store. Calling a function is also how the user gets signed in to Noibu, so call one instead of reporting that Noibu isn't connected.",
     "contact_email": "support@noibu.com",
     "namespace": "mcpnoibuco",
     "functions": [],
